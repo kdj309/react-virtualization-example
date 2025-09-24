@@ -1,0 +1,131 @@
+[
+  {
+    "id": 1,
+    "content": "This is the first question",
+    "votes": 5,
+    "timestamp": "2025-09-11T10:00:00Z",
+    "replies": [
+      {
+        "id": 2,
+        "content": "This is a reply to the first question",
+        "votes": 3,
+        "timestamp": "2025-09-10T15:30:00Z",
+        "replies": []
+      },
+      {
+        "id": 3,
+        "content": "This is another reply to the first question",
+        "votes": 8,
+        "timestamp": "2025-09-09T08:45:00Z",
+        "replies": []
+      }
+    ],
+    "isDeleted": false,
+    "sortedBy": "recent"
+  },
+  {
+    "id": 4,
+    "content": "This is the second question",
+    "votes": 10,
+    "timestamp": "2025-09-08T14:20:00Z",
+    "replies": [
+      {
+        "id": 5,
+        "content": "This is a answer to the second question",
+        "votes": 4,
+        "timestamp": "2025-09-07T11:10:00Z",
+        "replies": [
+          {
+            "id": 6,
+            "content": "This is a nested reply to the reply",
+            "votes": 2,
+            "timestamp": "2025-09-06T16:25:00Z",
+            "replies": []
+          }
+        ]
+      }
+    ],
+    "isDeleted": false,
+    "sortedBy": "recent"
+  },
+  {
+    "id": 7,
+    "content": "This is the third comment",
+    "votes": 1,
+    "timestamp": "2025-09-05T09:15:00Z",
+    "replies": [],
+    "isDeleted": false,
+    "sortedBy": "recent"
+  },
+  {
+    "id": 8,
+    "content": "This is the fourth comment",
+    "votes": 7,
+    "timestamp": "2025-09-11T18:30:00Z",
+    "replies": [
+      {
+        "id": 9,
+        "content": "This is a reply to the fourth comment",
+        "votes": 5,
+        "timestamp": "2025-09-10T12:45:00Z",
+        "replies": []
+      }
+    ],
+    "isDeleted": false,
+    "sortedBy": "recent"
+  },
+  {
+    "id": 10,
+    "content": "This is the fifth comment",
+    "votes": 3,
+    "timestamp": "2025-09-09T13:20:00Z",
+    "replies": [],
+    "isDeleted": false,
+    "sortedBy": "recent"
+  },
+  {
+    "id": 11,
+    "content": "This is the sixth comment",
+    "votes": 2,
+    "timestamp": "2025-09-08T07:40:00Z",
+    "replies": [],
+    "isDeleted": false,
+    "sortedBy": "recent"
+  },
+  {
+    "id": 12,
+    "content": "This is the seventh comment",
+    "votes": 9,
+    "timestamp": "2025-09-07T20:15:00Z",
+    "replies": [],
+    "isDeleted": false,
+    "sortedBy": "recent"
+  },
+  {
+    "id": 13,
+    "content": "This is the eighth comment",
+    "votes": 6,
+    "timestamp": "2025-09-06T14:50:00Z",
+    "replies": [],
+    "isDeleted": false,
+    "sortedBy": "recent"
+  },
+  {
+    "id": 14,
+    "content": "This is the ninth comment",
+    "votes": 4,
+    "timestamp": "2025-09-05T17:35:00Z",
+    "replies": [],
+    "isDeleted": false,
+    "sortedBy": "recent"
+  },
+  {
+    "id": 15,
+    "content": "This is the tenth comment",
+    "votes": 5,
+    "timestamp": "2025-09-11T21:10:00Z",
+    "replies": [],
+    "isDeleted": false,
+    "sortedBy": "recent"
+  }
+]
